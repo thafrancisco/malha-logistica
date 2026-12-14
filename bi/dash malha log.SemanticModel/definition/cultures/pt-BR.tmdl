@@ -1,0 +1,4617 @@
+cultureInfo pt-BR
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "vw_analise_entrega_BI": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "vw analise entrega BI": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "vw_Analise_Entregas_BI": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.ID_entrega": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "ID_Entrega"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ID entrega": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_Entrega": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification entrega": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity entrega": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier entrega": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential entrega": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.codigo_pedido": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Codigo_Pedido"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "codigo pedido": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Codigo_Pedido": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.tipo_registro": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Tipo_Registro"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tipo registro": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Tipo_Registro": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.data_pedido": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Data_Pedido"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "data pedido": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Data_Pedido": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "information pedido": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "fact pedido": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "info pedido": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "statistic pedido": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "document pedido": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "figure pedido": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "record pedido": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "vw_analise_entrega_BI.data_pedido.hierarquia_de_data": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "VariationSource": "Data_Pedido",
+			          "VariationSet": "Variação",
+			          "Hierarchy": "Hierarquia de datas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hierarquia de data": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hierarquia de information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de info": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de statistic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de document": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "hierarquia de figure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "hierarquia de record": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.data_pedido.ano": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "VariationSource": "Data_Pedido",
+			          "VariationSet": "Variação",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Ano"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data pedido ano": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information pedido ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "fact pedido ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "info pedido ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "statistic pedido ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "document pedido ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "figure pedido ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "record pedido ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.data_pedido.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "VariationSource": "Data_Pedido",
+			          "VariationSet": "Variação",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data pedido trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information pedido trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "fact pedido trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "info pedido trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "statistic pedido trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "document pedido trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "figure pedido trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "record pedido trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.data_pedido.mê": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "VariationSource": "Data_Pedido",
+			          "VariationSet": "Variação",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Mês"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mê": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data pedido mê": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information pedido mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "fact pedido mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "info pedido mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "statistic pedido mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "document pedido mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "figure pedido mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "record pedido mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.data_pedido.dia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "VariationSource": "Data_Pedido",
+			          "VariationSet": "Variação",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Dia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data pedido dia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information pedido dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "fact pedido dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "info pedido dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "statistic pedido dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "document pedido dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "figure pedido dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "record pedido dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.nome_CD": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Nome_CD"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nome CD": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Nome_CD": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "CD": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "nome album": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "album": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "nome disk": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "nome disc": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "nome recording": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "disk": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "disc": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "recording": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.lat_origem": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Lat_Origem"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lat origem": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Lat_Origem": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.lon_origem": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Lon_Origem"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lon origem": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Lon_Origem": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.nome_transportadora": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Nome_Transportadora"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nome transportadora": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Nome_Transportadora": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Transportadora": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.modal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Modal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "modal": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.CEP_destino": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "CEP_Destino"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "CEP destino": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "CEP_Destino": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.bairro": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Bairro"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "bairro": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.cidade_destino": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Cidade_Destino"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cidade destino": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Cidade_Destino": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.UF_destino": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "UF_Destino"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "UF destino": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "UF_Destino": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.regiao_metropolitana": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Regiao_Metropolitana"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "regiao metropolitana": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Regiao_Metropolitana": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.lat_destino": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Lat_Destino"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lat destino": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Lat_Destino": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.lon_destino": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Lon_Destino"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lon destino": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Lon_Destino": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.peso_kg": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Peso_Kg"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "peso kg": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Peso_Kg": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "kg": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.distancia_reta_km": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Distancia_Reta_Km"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "distancia reta km": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Distancia_Reta_Km": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.distancia_rota_km": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Distancia_Rota_Km"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "distancia rota km": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Distancia_Rota_Km": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.indice_sinuosidade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Indice_Sinuosidade"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "indice sinuosidade": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Indice_Sinuosidade": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.faixa_distancia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Faixa_Distancia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "faixa distancia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Faixa_Distancia": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.tempo_estimado_min": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Tempo_Estimado_Min"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tempo estimado min": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Tempo_Estimado_Min": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "tempo estimado minimum": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.valor_frete_calculado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Valor_Frete_Calculado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor frete calculado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Valor_Frete_Calculado": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.custo_por_km_real": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Custo_Por_Km_Real"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "custo por km real": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Custo_Por_Km_Real": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.prazo_prometido_dias": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Prazo_Prometido_Dias"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "prazo prometido dias": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Prazo_Prometido_Dias": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.data_entrega_real": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Data_Entrega_Real"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "data entrega real": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Data_Entrega_Real": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "information entrega real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "fact entrega real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "info entrega real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "statistic entrega real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "document entrega real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "figure entrega real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "record entrega real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "vw_analise_entrega_BI.data_entrega_real.hierarquia_de_data": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "VariationSource": "Data_Entrega_Real",
+			          "VariationSet": "Variação",
+			          "Hierarchy": "Hierarquia de datas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hierarquia de data": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hierarquia de information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de info": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de statistic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de document": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "hierarquia de figure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "hierarquia de record": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.data_entrega_real.ano": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "VariationSource": "Data_Entrega_Real",
+			          "VariationSet": "Variação",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Ano"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data entrega real ano": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information entrega real ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "fact entrega real ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "info entrega real ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "statistic entrega real ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "document entrega real ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "figure entrega real ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "record entrega real ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.data_entrega_real.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "VariationSource": "Data_Entrega_Real",
+			          "VariationSet": "Variação",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data entrega real trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information entrega real trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "fact entrega real trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "info entrega real trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "statistic entrega real trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "document entrega real trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "figure entrega real trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "record entrega real trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.data_entrega_real.mê": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "VariationSource": "Data_Entrega_Real",
+			          "VariationSet": "Variação",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Mês"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mê": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data entrega real mê": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information entrega real mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "fact entrega real mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "info entrega real mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "statistic entrega real mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "document entrega real mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "figure entrega real mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "record entrega real mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.data_entrega_real.dia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "VariationSource": "Data_Entrega_Real",
+			          "VariationSet": "Variação",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Dia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data entrega real dia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information entrega real dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "fact entrega real dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "info entrega real dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "statistic entrega real dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "document entrega real dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "figure entrega real dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "record entrega real dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.dias_lead_time_real": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Dias_Lead_Time_Real"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dias lead time real": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Dias_Lead_Time_Real": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "real": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "time real": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "lead time real": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "dias lead duration real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "dias lead interval real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "dias lead moment real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "lead duration real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "lead interval real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "lead moment real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "duration real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "interval real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "moment real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "dias lead period real": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI.status_SLA": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "vw_Analise_Entregas_BI",
+			          "ConceptualProperty": "Status_SLA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "status SLA": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Status_SLA": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "SLA": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "category sla": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "importance sla": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "prestige sla": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "prominence sla": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "condition sla": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "class sla": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "grade sla": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "level sla": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "position sla": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "rank sla": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "simulador_peso_Kg": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Simulador Peso (Kg)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "simulador peso (Kg)": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "simulador_peso_Kg.simulador_peso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Simulador Peso (Kg)",
+			          "ConceptualProperty": "Simulador Peso (Kg)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "simulador peso": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "simulador peso (Kg)": {
+			            "State": "Generated"
+			          }
+			        }
+			      ],
+			      "Units": [
+			        "kilogram",
+			        "Kg"
+			      ]
+			    },
+			    "simulador_peso_Kg.valor_simulador_peso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Simulador Peso (Kg)",
+			          "ConceptualProperty": "Valor Simulador Peso (Kg)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor simulador peso": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "valor simulador peso (Kg)": {
+			            "State": "Generated"
+			          }
+			        }
+			      ],
+			      "Units": [
+			        "kilogram",
+			        "Kg"
+			      ]
+			    },
+			    "ajuste_tarifa_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Ajuste Tarifa (%)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ajuste tarifa (%)": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "ajuste_tarifa_.ajuste_tarifa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Ajuste Tarifa (%)",
+			          "ConceptualProperty": "Ajuste Tarifa (%)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ajuste tarifa": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ajuste tarifa (%)": {
+			            "State": "Generated"
+			          }
+			        }
+			      ],
+			      "Units": [
+			        "percentage",
+			        "%"
+			      ]
+			    },
+			    "ajuste_tarifa_.valor_ajuste_tarifa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Ajuste Tarifa (%)",
+			          "ConceptualProperty": "Valor Ajuste Tarifa (%)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor ajuste tarifa": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "valor ajuste tarifa (%)": {
+			            "State": "Generated"
+			          }
+			        }
+			      ],
+			      "Units": [
+			        "percentage",
+			        "%"
+			      ]
+			    },
+			    "medida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "medida": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.frete_simulado_r": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Frete Simulado (R$)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "frete simulado (r$)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "frete simulado": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "medida.melhor_opcao_frete": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Melhor Opcao Frete"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "melhor opcao frete": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Melhor Opção de Frete": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida.economia_vs_expresso_r": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Economia vs Expresso (R$)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "economia vs expresso (r$)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "economia vs expresso": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "medida.total_entregas_históricas": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Total Entregas Históricas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total entregas históricas": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aggregate entrega histórica": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "overall entrega histórica": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "medida.OTD_histórico": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "% OTD Histórico"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% OTD histórico": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage otd histórico": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "pct otd histórico": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "OTD": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida.taxa_de_atraso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "% Taxa de Atraso"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% taxa de atraso": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage taxon de atraso": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "pct taxon de atraso": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "medida.custo_médio_por_km_r": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Custo Médio por Km (R$)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "custo médio por km (r$)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "custo médio por km": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "medida.frete_médio_histórico_r": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Frete Médio Histórico (R$)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "frete médio histórico (r$)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "frete médio histórico": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "vw_analise_entrega_BI_data_entrega_real_mê_has_vw_analise_entrega_BI_data_entrega_real_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI.data_entrega_real.mê": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_entrega_real.mê"
+			          }
+			        },
+			        "vw_analise_entrega_BI.data_entrega_real.dia": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_entrega_real.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.mê"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_have_dias"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.dia"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dias_have_mê"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.dia"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dias_are_in_mê1"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_data_entrega_real_trimestre_has_vw_analise_entrega_BI_data_entrega_real_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI.data_entrega_real.trimestre": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_entrega_real.trimestre"
+			          }
+			        },
+			        "vw_analise_entrega_BI.data_entrega_real.mê": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_entrega_real.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.trimestre"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_mê"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.mê"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_have_trimestres"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.mê"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_are_in_trimestres1"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_data_entrega_real_ano_has_vw_analise_entrega_BI_data_entrega_real_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI.data_entrega_real.ano": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_entrega_real.ano"
+			          }
+			        },
+			        "vw_analise_entrega_BI.data_entrega_real.trimestre": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_entrega_real.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.ano"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "anos_have_trimestres"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.trimestre"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_anos"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.trimestre"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_are_in_anos1"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_data_entrega_real_hierarquia_de_data_has_vw_analise_entrega_BI_data_entrega_real_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI.data_entrega_real.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_entrega_real.hierarquia_de_data"
+			          }
+			        },
+			        "vw_analise_entrega_BI.data_entrega_real.dia": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_entrega_real.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_dias"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_data_entrega_real_hierarquia_de_data_has_vw_analise_entrega_BI_data_entrega_real_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI.data_entrega_real.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_entrega_real.hierarquia_de_data"
+			          }
+			        },
+			        "vw_analise_entrega_BI.data_entrega_real.mê": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_entrega_real.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_mê"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_data_entrega_real_hierarquia_de_data_has_vw_analise_entrega_BI_data_entrega_real_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI.data_entrega_real.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_entrega_real.hierarquia_de_data"
+			          }
+			        },
+			        "vw_analise_entrega_BI.data_entrega_real.trimestre": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_entrega_real.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_trimestres"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_data_entrega_real_hierarquia_de_data_has_vw_analise_entrega_BI_data_entrega_real_ano": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI.data_entrega_real.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_entrega_real.hierarquia_de_data"
+			          }
+			        },
+			        "vw_analise_entrega_BI.data_entrega_real.ano": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_entrega_real.ano"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_anos"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_data_entrega_real_has_hierarquia_de_data": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI.data_entrega_real": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_entrega_real"
+			          }
+			        },
+			        "vw_analise_entrega_BI.data_entrega_real.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_entrega_real.hierarquia_de_data"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real.hierarquia_de_data"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "data_entrega_reals_have_hierarquia_de_data"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_data_pedido_mê_has_vw_analise_entrega_BI_data_pedido_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI.data_pedido.mê": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_pedido.mê"
+			          }
+			        },
+			        "vw_analise_entrega_BI.data_pedido.dia": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_pedido.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.mê"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_have_dias1"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.dia"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dias_have_mê1"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.dia"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dias_are_in_mê"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_data_pedido_trimestre_has_vw_analise_entrega_BI_data_pedido_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI.data_pedido.trimestre": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_pedido.trimestre"
+			          }
+			        },
+			        "vw_analise_entrega_BI.data_pedido.mê": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_pedido.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.trimestre"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_mê1"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.mê"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_have_trimestres1"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.mê"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_are_in_trimestres"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_data_pedido_ano_has_vw_analise_entrega_BI_data_pedido_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI.data_pedido.ano": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_pedido.ano"
+			          }
+			        },
+			        "vw_analise_entrega_BI.data_pedido.trimestre": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_pedido.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.ano"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "anos_have_trimestres1"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.trimestre"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_anos1"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.trimestre"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_are_in_anos"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_data_pedido_hierarquia_de_data_has_vw_analise_entrega_BI_data_pedido_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI.data_pedido.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_pedido.hierarquia_de_data"
+			          }
+			        },
+			        "vw_analise_entrega_BI.data_pedido.dia": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_pedido.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_dias1"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_data_pedido_hierarquia_de_data_has_vw_analise_entrega_BI_data_pedido_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI.data_pedido.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_pedido.hierarquia_de_data"
+			          }
+			        },
+			        "vw_analise_entrega_BI.data_pedido.mê": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_pedido.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_mê1"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_data_pedido_hierarquia_de_data_has_vw_analise_entrega_BI_data_pedido_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI.data_pedido.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_pedido.hierarquia_de_data"
+			          }
+			        },
+			        "vw_analise_entrega_BI.data_pedido.trimestre": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_pedido.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_trimestres1"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_data_pedido_hierarquia_de_data_has_vw_analise_entrega_BI_data_pedido_ano": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI.data_pedido.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_pedido.hierarquia_de_data"
+			          }
+			        },
+			        "vw_analise_entrega_BI.data_pedido.ano": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_pedido.ano"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_anos1"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_data_pedido_has_hierarquia_de_data": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI.data_pedido": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_pedido"
+			          }
+			        },
+			        "vw_analise_entrega_BI.data_pedido.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_pedido.hierarquia_de_data"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI.data_pedido"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_pedido.hierarquia_de_data"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "data_pedidos_have_hierarquia_de_data"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_medida_frete_médio_histórico_r": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "medida.frete_médio_histórico_r": {
+			          "Target": {
+			            "Entity": "medida.frete_médio_histórico_r"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "medida.frete_médio_histórico_r"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_frete_médio_histórico_r"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_medida_custo_médio_por_km_r": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "medida.custo_médio_por_km_r": {
+			          "Target": {
+			            "Entity": "medida.custo_médio_por_km_r"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "medida.custo_médio_por_km_r"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_custo_médio_por_km_r"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_medida_taxa_de_atraso": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "medida.taxa_de_atraso": {
+			          "Target": {
+			            "Entity": "medida.taxa_de_atraso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "medida.taxa_de_atraso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have__taxa_de_atraso"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_medida_OTD_histórico": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "medida.OTD_histórico": {
+			          "Target": {
+			            "Entity": "medida.OTD_histórico"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "medida.OTD_histórico"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have__OTD_histórico"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_medida_total_entregas_históricas": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "medida.total_entregas_históricas": {
+			          "Target": {
+			            "Entity": "medida.total_entregas_históricas"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "medida.total_entregas_históricas"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_total_entregas_históricas"
+			        }
+			      ]
+			    },
+			    "medida_has_economia_vs_expresso_r": {
+			      "Binding": {
+			        "ConceptualEntity": "Medidas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medida": {
+			          "Target": {
+			            "Entity": "medida"
+			          }
+			        },
+			        "medida.economia_vs_expresso_r": {
+			          "Target": {
+			            "Entity": "medida.economia_vs_expresso_r"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medida"
+			            },
+			            "Object": {
+			              "Role": "medida.economia_vs_expresso_r"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medidas_have_economia_vs_expresso_r"
+			        }
+			      ]
+			    },
+			    "medida_has_melhor_opcao_frete": {
+			      "Binding": {
+			        "ConceptualEntity": "Medidas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medida": {
+			          "Target": {
+			            "Entity": "medida"
+			          }
+			        },
+			        "medida.melhor_opcao_frete": {
+			          "Target": {
+			            "Entity": "medida.melhor_opcao_frete"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medida"
+			            },
+			            "Object": {
+			              "Role": "medida.melhor_opcao_frete"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medidas_have_melhor_opcao_frete"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_medida_frete_simulado_r": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "medida.frete_simulado_r": {
+			          "Target": {
+			            "Entity": "medida.frete_simulado_r"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "medida.frete_simulado_r"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_frete_simulado_r"
+			        }
+			      ]
+			    },
+			    "simulador_peso_Kg_has_medida_frete_simulado_r": {
+			      "Binding": {
+			        "ConceptualEntity": "Simulador Peso (Kg)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "simulador_peso_Kg": {
+			          "Target": {
+			            "Entity": "simulador_peso_Kg"
+			          }
+			        },
+			        "medida.frete_simulado_r": {
+			          "Target": {
+			            "Entity": "medida.frete_simulado_r"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "simulador_peso_Kg"
+			            },
+			            "Object": {
+			              "Role": "medida.frete_simulado_r"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "simulador_peso_Kg_have_frete_simulado_r"
+			        }
+			      ]
+			    },
+			    "ajuste_tarifa__has_medida_frete_simulado_r": {
+			      "Binding": {
+			        "ConceptualEntity": "Ajuste Tarifa (%)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ajuste_tarifa_": {
+			          "Target": {
+			            "Entity": "ajuste_tarifa_"
+			          }
+			        },
+			        "medida.frete_simulado_r": {
+			          "Target": {
+			            "Entity": "medida.frete_simulado_r"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ajuste_tarifa_"
+			            },
+			            "Object": {
+			              "Role": "medida.frete_simulado_r"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ajuste_tarifa__have_frete_simulado_r"
+			        }
+			      ]
+			    },
+			    "ajuste_tarifa__has_valor_ajuste_tarifa": {
+			      "Binding": {
+			        "ConceptualEntity": "Ajuste Tarifa (%)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ajuste_tarifa_": {
+			          "Target": {
+			            "Entity": "ajuste_tarifa_"
+			          }
+			        },
+			        "ajuste_tarifa_.valor_ajuste_tarifa": {
+			          "Target": {
+			            "Entity": "ajuste_tarifa_.valor_ajuste_tarifa"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ajuste_tarifa_"
+			            },
+			            "Object": {
+			              "Role": "ajuste_tarifa_.valor_ajuste_tarifa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ajuste_tarifa__have_valor_ajuste_tarifa"
+			        }
+			      ]
+			    },
+			    "ajuste_tarifa__has_ajuste_tarifa": {
+			      "Binding": {
+			        "ConceptualEntity": "Ajuste Tarifa (%)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ajuste_tarifa_": {
+			          "Target": {
+			            "Entity": "ajuste_tarifa_"
+			          }
+			        },
+			        "ajuste_tarifa_.ajuste_tarifa": {
+			          "Target": {
+			            "Entity": "ajuste_tarifa_.ajuste_tarifa"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ajuste_tarifa_"
+			            },
+			            "Object": {
+			              "Role": "ajuste_tarifa_.ajuste_tarifa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ajuste_tarifa__have_ajuste_tarifas"
+			        }
+			      ]
+			    },
+			    "simulador_peso_Kg_has_valor_simulador_peso": {
+			      "Binding": {
+			        "ConceptualEntity": "Simulador Peso (Kg)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "simulador_peso_Kg": {
+			          "Target": {
+			            "Entity": "simulador_peso_Kg"
+			          }
+			        },
+			        "simulador_peso_Kg.valor_simulador_peso": {
+			          "Target": {
+			            "Entity": "simulador_peso_Kg.valor_simulador_peso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "simulador_peso_Kg"
+			            },
+			            "Object": {
+			              "Role": "simulador_peso_Kg.valor_simulador_peso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "simulador_peso_Kg_have_valor_simulador_peso"
+			        }
+			      ]
+			    },
+			    "simulador_peso_Kg_has_simulador_peso": {
+			      "Binding": {
+			        "ConceptualEntity": "Simulador Peso (Kg)"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "simulador_peso_Kg": {
+			          "Target": {
+			            "Entity": "simulador_peso_Kg"
+			          }
+			        },
+			        "simulador_peso_Kg.simulador_peso": {
+			          "Target": {
+			            "Entity": "simulador_peso_Kg.simulador_peso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "simulador_peso_Kg"
+			            },
+			            "Object": {
+			              "Role": "simulador_peso_Kg.simulador_peso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "simulador_peso_Kg_have_simulador_pesos"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_status_SLA": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.status_SLA": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.status_SLA"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.status_SLA"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_status_SLA"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_dias_lead_time_real": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.dias_lead_time_real": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.dias_lead_time_real"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.dias_lead_time_real"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_dias_lead_time_reals"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_data_entrega_real": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.data_entrega_real": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_entrega_real"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_entrega_real"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_data_entrega_reals"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_prazo_prometido_dias": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.prazo_prometido_dias": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.prazo_prometido_dias"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.prazo_prometido_dias"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_prazo_prometido_dias"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_custo_por_km_real": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.custo_por_km_real": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.custo_por_km_real"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.custo_por_km_real"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_custo_por_km_reals"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_valor_frete_calculado": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.valor_frete_calculado": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.valor_frete_calculado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.valor_frete_calculado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_valor_frete_calculados"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_tempo_estimado_min": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.tempo_estimado_min": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.tempo_estimado_min"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.tempo_estimado_min"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_tempo_estimado_mins"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_faixa_distancia": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.faixa_distancia": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.faixa_distancia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.faixa_distancia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_faixa_distancias"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_indice_sinuosidade": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.indice_sinuosidade": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.indice_sinuosidade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.indice_sinuosidade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_indice_sinuosidades"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_distancia_rota_km": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.distancia_rota_km": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.distancia_rota_km"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.distancia_rota_km"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_distancia_rota_km"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_distancia_reta_km": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.distancia_reta_km": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.distancia_reta_km"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.distancia_reta_km"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_distancia_reta_km"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_peso_kg": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.peso_kg": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.peso_kg"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.peso_kg"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_peso_kg"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_lon_destino": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.lon_destino": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.lon_destino"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.lon_destino"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_lon_destinos"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_lat_destino": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.lat_destino": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.lat_destino"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.lat_destino"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_lat_destinos"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_regiao_metropolitana": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.regiao_metropolitana": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.regiao_metropolitana"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.regiao_metropolitana"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_regiao_metropolitanas"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_UF_destino": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.UF_destino": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.UF_destino"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.UF_destino"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_UF_destinos"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_cidade_destino": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.cidade_destino": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.cidade_destino"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.cidade_destino"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_cidade_destinos"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_bairro": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.bairro": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.bairro"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.bairro"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_bairros"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_CEP_destino": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.CEP_destino": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.CEP_destino"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.CEP_destino"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_CEP_destinos"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_modal": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.modal": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.modal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.modal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_modals"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_nome_transportadora": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.nome_transportadora": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.nome_transportadora"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.nome_transportadora"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_nome_transportadoras"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_lon_origem": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.lon_origem": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.lon_origem"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.lon_origem"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_lon_origems"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_lat_origem": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.lat_origem": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.lat_origem"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.lat_origem"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_lat_origems"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_nome_CD": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.nome_CD": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.nome_CD"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.nome_CD"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_nome_CD"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_data_pedido": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.data_pedido": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.data_pedido"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.data_pedido"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_data_pedidos"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_tipo_registro": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.tipo_registro": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.tipo_registro"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.tipo_registro"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_tipo_registros"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_codigo_pedido": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.codigo_pedido": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.codigo_pedido"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.codigo_pedido"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_codigo_pedidos"
+			        }
+			      ]
+			    },
+			    "vw_analise_entrega_BI_has_ID_entrega": {
+			      "Binding": {
+			        "ConceptualEntity": "vw_Analise_Entregas_BI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vw_analise_entrega_BI": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI"
+			          }
+			        },
+			        "vw_analise_entrega_BI.ID_entrega": {
+			          "Target": {
+			            "Entity": "vw_analise_entrega_BI.ID_entrega"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vw_analise_entrega_BI"
+			            },
+			            "Object": {
+			              "Role": "vw_analise_entrega_BI.ID_entrega"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vw_analise_entrega_BI_have_ID_entregas"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

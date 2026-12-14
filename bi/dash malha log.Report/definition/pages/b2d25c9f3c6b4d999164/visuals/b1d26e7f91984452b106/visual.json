@@ -1,0 +1,233 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "b1d26e7f91984452b106",
+  "position": {
+    "x": 306,
+    "y": 118,
+    "z": 1500,
+    "height": 150,
+    "width": 389,
+    "tabOrder": 1500
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Total Entregas Históricas"
+                }
+              },
+              "queryRef": "Medidas.Total Entregas Históricas",
+              "nativeQueryRef": "v",
+              "displayName": "v"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\": \"https://vega.github.io/schema/vega-lite/v5.json\", \"data\": {\"name\": \"dataset\"}, \"transform\": [{\"calculate\": \"replace(replace(replace(format(datum.v, '',.0f''), regexp('','',''g''), ''#''), regexp(''[.]'',''g''), '',''), regexp(''#'',''g''), ''.'')\", \"as\": \"t\"}], \"layer\": [{\"mark\": {\"type\": \"rect\", \"cornerRadius\": 20, \"color\": \"#6B46D9\", \"opacity\": 0.14}, \"encoding\": {\"x\": {\"value\": 16}, \"x2\": {\"value\": 108}, \"y\": {\"value\": {\"expr\": \"height/2 - 46\"}}, \"y2\": {\"value\": {\"expr\": \"height/2 + 46\"}}}}, {\"mark\": {\"type\": \"point\", \"shape\": \"M-0.9,-0.45L0,-0.9L0.9,-0.45L0.9,0.5L0,0.95L-0.9,0.5Z M-0.9,-0.45L0,0L0.9,-0.45 M0,0L0,0.95\", \"size\": 2300, \"filled\": false, \"stroke\": \"#6B46D9\", \"strokeWidth\": 4.5, \"opacity\": 1}, \"encoding\": {\"x\": {\"value\": 62}, \"y\": {\"value\": {\"expr\": \"height/2\"}}}}, {\"mark\": {\"type\": \"text\", \"align\": \"left\", \"baseline\": \"middle\", \"fontSize\": 22, \"fontWeight\": \"normal\", \"limit\": 249}, \"encoding\": {\"x\": {\"value\": 126}, \"y\": {\"value\": {\"expr\": \"height/2 + -28\"}}, \"text\": {\"value\": \"Entregas realizadas\"}}}, {\"mark\": {\"type\": \"text\", \"align\": \"left\", \"baseline\": \"middle\", \"fontSize\": 46, \"fontWeight\": \"bold\", \"limit\": 249}, \"encoding\": {\"x\": {\"value\": 126}, \"y\": {\"value\": {\"expr\": \"height/2 + 20\"}}, \"text\": {\"field\": \"t\"}}}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"background\": \"transparent\", \"font\": \"Segoe UI\", \"view\": {\"stroke\": \"transparent\"}, \"text\": {\"color\": \"#000000\"}, \"legend\": {\"labelFontSize\": 18, \"labelColor\": \"#000000\", \"symbolSize\": 200}, \"axis\": {\"title\": null, \"domain\": false, \"ticks\": false, \"labelColor\": \"#000000\", \"labelFontSize\": 18, \"gridColor\": \"#E8E6F2\"}}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vegaLite'"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'6.4.3'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stateManagement": [
+        {
+          "properties": {
+            "viewportHeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "118D"
+                }
+              }
+            },
+            "viewportWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "355D"
+                }
+              }
+            },
+            "supportFieldConfiguration": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"v\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false}}'"
+                }
+              }
+            },
+            "denebMetaVersion": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2'"
+                }
+              }
+            },
+            "consolidateFieldParameters": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "developer": [
+        {
+          "properties": {
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2.0.1.0'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2DFEE'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

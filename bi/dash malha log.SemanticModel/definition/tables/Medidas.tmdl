@@ -1,0 +1,137 @@
+table Medidas
+	lineageTag: 478b64f2-c513-4b3a-9e5e-af16ac1bc888
+
+	measure 'Frete Simulado (R$)' = ```
+			
+			VAR DistMedia = AVERAGE(vw_Analise_Entregas_BI[Distancia_Rota_Km])
+			VAR Peso = 'Simulador Peso (Kg)'[Valor Simulador Peso (Kg)]
+			VAR Ajuste = 1 + 'Ajuste Tarifa (%)'[Valor Ajuste Tarifa (%)]
+			VAR FatorPeso = 
+			    SWITCH(
+			        TRUE(),
+			        Peso <= 5, 1.00,
+			        Peso <= 15, 1.15,
+			        1.35
+			    )
+			VAR TaxaFixa = 
+			    SWITCH(
+			        SELECTEDVALUE(vw_Analise_Entregas_BI[Nome_Transportadora]),
+			        "LogFast Express", 14.50,
+			        "TransRápido Urbano", 18.00,
+			        "Rodoviário Nacional", 9.90,
+			        0
+			    )
+			VAR CustoKm = 
+			    SWITCH(
+			        SELECTEDVALUE(vw_Analise_Entregas_BI[Nome_Transportadora]),
+			        "LogFast Express", 1.85,
+			        "TransRápido Urbano", 1.40,
+			        "Rodoviário Nacional", 1.15,
+			        0
+			    )
+			RETURN
+			IF(
+			    ISINSCOPE(vw_Analise_Entregas_BI[Nome_Transportadora]),
+			    (TaxaFixa + (DistMedia * CustoKm)) * FatorPeso * Ajuste,
+			    BLANK()
+			)
+			```
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 02. Simulador
+		lineageTag: 698fd9de-cd32-41c8-88a0-a36fc5f2b623
+
+	measure 'Melhor Opcao Frete' =
+			
+			VAR TabelaCotacao =
+			    ADDCOLUMNS(
+			        VALUES(vw_Analise_Entregas_BI[Nome_Transportadora]),
+			        "@Valor", [Frete Simulado (R$)]
+			    )
+			VAR MenorValor = MINX(TabelaCotacao, [@Valor])
+			VAR MelhorTransp =
+			    MAXX(
+			        FILTER(TabelaCotacao, [@Valor] = MenorValor),
+			        vw_Analise_Entregas_BI[Nome_Transportadora]
+			    )
+			RETURN
+			MelhorTransp & " (" & FORMAT(MenorValor, "R$ #,##0.00") & ")"
+		displayFolder: 02. Simulador
+		lineageTag: a1b2c3d4-0001-4000-8000-000000000001
+
+	measure 'Economia vs Expresso (R$)' =
+			
+			VAR TabelaCotacao =
+			    ADDCOLUMNS(
+			        VALUES(vw_Analise_Entregas_BI[Nome_Transportadora]),
+			        "@Valor", [Frete Simulado (R$)]
+			    )
+			VAR MaiorValor = MAXX(TabelaCotacao, [@Valor])
+			VAR MenorValor = MINX(TabelaCotacao, [@Valor])
+			RETURN
+			MaiorValor - MenorValor
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 02. Simulador
+		lineageTag: a1b2c3d4-0001-4000-8000-000000000002
+
+	measure 'Total Entregas Históricas' =
+			
+			CALCULATE(
+			    COUNTROWS(vw_Analise_Entregas_BI),
+			    vw_Analise_Entregas_BI[Tipo_Registro] = "HISTORICO"
+			)
+		formatString: #,##0
+		displayFolder: 01. Visão Geral (Histórico)
+		lineageTag: a1b2c3d4-0001-4000-8000-000000000003
+
+	measure '% OTD Histórico' =
+			
+			DIVIDE(
+			    CALCULATE(
+			        COUNTROWS(vw_Analise_Entregas_BI),
+			        vw_Analise_Entregas_BI[Status_SLA] = "No Prazo",
+			        vw_Analise_Entregas_BI[Tipo_Registro] = "HISTORICO"
+			    ),
+			    [Total Entregas Históricas],
+			    0
+			)
+		formatString: 0.0%
+		displayFolder: 01. Visão Geral (Histórico)
+		lineageTag: a1b2c3d4-0001-4000-8000-000000000004
+
+	measure '% Taxa de Atraso' = 1 - [% OTD Histórico]
+		formatString: 0.0%
+		displayFolder: 01. Visão Geral (Histórico)
+		lineageTag: a1b2c3d4-0001-4000-8000-000000000005
+
+	measure 'Custo Médio por Km (R$)' =
+			
+			CALCULATE(
+			    AVERAGE(vw_Analise_Entregas_BI[Custo_Por_Km_Real]),
+			    vw_Analise_Entregas_BI[Tipo_Registro] = "HISTORICO"
+			)
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 01. Visão Geral (Histórico)
+		lineageTag: a1b2c3d4-0001-4000-8000-000000000006
+
+	measure 'Frete Médio Histórico (R$)' =
+			
+			CALCULATE(
+			    AVERAGE(vw_Analise_Entregas_BI[Valor_Frete_Calculado]),
+			    vw_Analise_Entregas_BI[Tipo_Registro] = "HISTORICO"
+			)
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 01. Visão Geral (Histórico)
+		lineageTag: a1b2c3d4-0001-4000-8000-000000000007
+
+	partition Medidas = m
+		mode: import
+		source =
+				let
+				    Fonte = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#"Coluna 1" = _t]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(Fonte,{{"Coluna 1", type text}}),
+				    #"Colunas Removidas" = Table.RemoveColumns(#"Tipo Alterado",{"Coluna 1"})
+				in
+				    #"Colunas Removidas"
+
+	annotation PBI_ResultType = Table
+

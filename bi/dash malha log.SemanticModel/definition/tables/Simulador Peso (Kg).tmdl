@@ -1,0 +1,28 @@
+table 'Simulador Peso (Kg)'
+	lineageTag: 6b47d217-686c-4235-b49b-4cac7bf06787
+
+	measure 'Valor Simulador Peso (Kg)' = SELECTEDVALUE('Simulador Peso (Kg)'[Simulador Peso (Kg)], 5)
+		lineageTag: 40d36531-5f5f-41cb-b399-c05f9efa9d58
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Simulador Peso (Kg)'
+		lineageTag: 534031cb-4e71-4908-b054-69fb331d6286
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'Simulador Peso (Kg)' = calculated
+		mode: import
+		source = GENERATESERIES(0.5, 30, 0.5)
+
+	annotation PBI_Id = 37e0e35cf0c74c2a9c80419634149dfe
+

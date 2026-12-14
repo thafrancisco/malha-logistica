@@ -1,0 +1,25 @@
+model Model
+	culture: pt-BR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: pt-BR
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["vw_Analise_Entregas_BI","Medidas"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table vw_Analise_Entregas_BI
+ref table DateTableTemplate_c9ad6f1d-9019-4f4d-81e8-edadd0e1eefa
+ref table LocalDateTable_fd63fc43-c8ea-4fc1-8130-c6726450f1da
+ref table LocalDateTable_0ab5813a-d386-4e51-9b5b-570571c4f27f
+ref table 'Simulador Peso (Kg)'
+ref table 'Ajuste Tarifa (%)'
+ref table Medidas
+
+ref cultureInfo pt-BR
+

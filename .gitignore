@@ -1,0 +1,18 @@
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Ambiente virtual e arquivos temporários do Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+
+# Arquivos temporários do Windows / VS Code
+.DS_Store
+Thumbs.db
+
+backup_*/
+python/corrigir_tooltip.py
+python/melhorar_transportadoras.py
+python/gerar_paginas_*.py

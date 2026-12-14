@@ -1,0 +1,10 @@
+relationship 646f8d24-0021-4c93-b64a-e6c424af2ad4
+	joinOnDateBehavior: datePartOnly
+	fromColumn: vw_Analise_Entregas_BI.Data_Pedido
+	toColumn: LocalDateTable_fd63fc43-c8ea-4fc1-8130-c6726450f1da.Date
+
+relationship c5911c4f-18c3-4dbf-b647-cf41fb1bd17c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: vw_Analise_Entregas_BI.Data_Entrega_Real
+	toColumn: LocalDateTable_0ab5813a-d386-4e51-9b5b-570571c4f27f.Date
+

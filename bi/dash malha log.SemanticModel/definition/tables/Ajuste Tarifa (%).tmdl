@@ -1,0 +1,28 @@
+table 'Ajuste Tarifa (%)'
+	lineageTag: c1667f14-d040-45f0-9496-26cf0beb47ba
+
+	measure 'Valor Ajuste Tarifa (%)' = SELECTEDVALUE('Ajuste Tarifa (%)'[Ajuste Tarifa (%)], 0)
+		lineageTag: d49ddc27-3db3-414f-a23d-0a12fc5cf9b0
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Ajuste Tarifa (%)'
+		lineageTag: f52bd149-5e19-4188-8146-eeaa305191f0
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'Ajuste Tarifa (%)' = calculated
+		mode: import
+		source = GENERATESERIES(-0.2, 0.5, 0.05)
+
+	annotation PBI_Id = bd146a4cb05d4fe58ed1d931ccf9252d
+
